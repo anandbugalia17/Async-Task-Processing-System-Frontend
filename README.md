@@ -1,4 +1,4 @@
-# syringe-intern-frontend
+# Async-Task-Processing-System
 
 React + Vite frontend for the async task processing demo. 
 Connects to syringe-intern-backend and displays real-time 
